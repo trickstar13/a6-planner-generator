@@ -9,6 +9,14 @@ It produces two kinds of pages:
 
 Print the A4 sheets, cut each one in half, fold and nest the pieces, sew them together, and you get an A6 book of about 400 pages.
 
+A monthly spread (August 2027 — the sixth-week overflow days sit in the spare column at the right edge):
+
+![Monthly spread](images/monthly-spread.svg)
+
+A free-page spread:
+
+![Free pages spread](images/free-spread.svg)
+
 ## How this repository is meant to be used
 
 This is not so much a finished, general-purpose generator as a **worked example / reference implementation**. The intended use: if you want a planner like this in your own size and design, have your AI assistant (Muse, etc.) read this code, tell it "I want something like this," and let it generate a customized version for you.
