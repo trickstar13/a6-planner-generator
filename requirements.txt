@@ -1,0 +1,6 @@
+reportlab
+pypdf
+
+# Only needed for otf2ttf.py (converting a CFF-based .otf font to .ttf):
+# fonttools
+# cu2qu

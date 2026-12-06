@@ -1,0 +1,11 @@
+# Font files are never committed: bring your own font, and note that
+# commercial fonts must not be redistributed.
+fonts/
+*.ttf
+*.otf
+
+# Generated PDFs
+output/
+
+__pycache__/
+.venv/
