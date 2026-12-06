@@ -80,7 +80,7 @@ The imposition assumes this binding workflow: cut, fold, nest, sew.
 1. Print all A4 sheets double-sided (**long-edge binding**) and stack them in print order.
 2. Cut each sheet in half horizontally.
 3. **The top halves form the first half of the book; the bottom halves form the second half.**
-4. Within each pile, take the pieces in print order, four at a time, and nest them to make a 16-page signature. To fold a piece: front side up, fold the left half over the right half (the front sides meet inside).
+4. Within each pile, take the pieces in print order, four at a time, nest them, and fold each bundle in half to make a 16-page signature.
 5. Sew the signatures together in order.
 
 The monthly section is 4 A4 sheets = 32 book pages (page 1 is blank, pages 2–25 are the monthly spreads, pages 26–32 are filled with the free-page design). The free section is 46 A4 sheets = 368 pages (365 days plus 3 spare), as 23 signatures of 16 pages.
