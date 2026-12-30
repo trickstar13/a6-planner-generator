@@ -1,17 +1,5 @@
 #!/usr/bin/env python3
-"""Convert a CFF-based OTF font to a TrueType-flavored TTF.
-
-reportlab's TTFont only accepts TrueType outlines, so a CFF-based
-.otf (a common format for commercial fonts) must be converted
-before it can be used via PLANNER_FONT_PATH. The conversion replaces
-the cubic (CFF) outlines with quadratic approximations.
-
-Usage:
-    python3 otf2ttf.py YourFont.otf YourFont.ttf
-
-Requires fontTools and cu2qu (not needed by the other scripts):
-    pip install fonttools cu2qu
-"""
+"""Approximate cubic CFF outlines with quadratic TrueType curves for ReportLab."""
 import sys
 
 from fontTools.ttLib import TTFont, newTable
