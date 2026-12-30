@@ -17,6 +17,8 @@ A free-page spread:
 
 ![Free pages spread](images/free-spread.png)
 
+[How I made my 2027 planner](https://www.pentaprogram.tokyo/blog/handmade-planner-2027/) (in Japanese)
+
 ## How this repository is meant to be used
 
 This is not so much a finished, general-purpose generator as a **worked example / reference implementation**. The intended use: if you want a planner like this in your own size and design, have your AI assistant (Muse, etc.) read this code, tell it "I want something like this," and let it generate a customized version for you.
