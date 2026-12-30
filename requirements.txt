@@ -1,6 +1,7 @@
-reportlab
-pypdf
+# Tested with Python 3.12 (Python 3.10+ required)
+reportlab==5.1.0
+pypdf==7.4.2
 
 # Only needed for otf2ttf.py (converting a CFF-based .otf font to .ttf):
-# fonttools
-# cu2qu
+# fonttools==4.69.1
+# cu2qu==1.6.7.post2
